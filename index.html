@@ -23,6 +23,9 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 
 
+
+
+
 function nextClip() {
   let previous = -1;
   try {
@@ -30,9 +33,11 @@ function nextClip() {
     if (stored !== null) previous = Number(stored);
   } catch {}
 
+
   const hasPrevious = Number.isInteger(previous) && previous >= 0 && previous < clipCount;
   let index = Math.floor(Math.random() * (clipCount - (hasPrevious ? 1 : 0)));
   if (hasPrevious && index >= previous) index += 1;
+
 
   try {
     localStorage.setItem(key, String(index));
@@ -40,6 +45,9 @@ function nextClip() {
   return index;
 }
 
+
+const clip = String(nextClip() + 1).padStart(2, '0');
+video.poster = posterBase + clip + '.jpg';
 video.muted = true;
 video.src = fileBase + 'clip-' + clip + '.mp4';
 
