@@ -13,52 +13,40 @@ button:focus-visible{outline:3px solid #40b4e5;outline-offset:3px}
 poster="https://irsslab.forestry.ubc.ca/files/2026/12/irss-home-01.jpg"></video>
 <button id="motion" type="button">Play footage</button>
 <script>
-const clipCount = 19;
-const key = 'irss.homepage.video.last';
 const fileBase = 'https://github.com/ncoops/IRSSWebsiteVideos/releases/download/homepage-hd-v1/';
 const posterBase = 'https://irsslab.forestry.ubc.ca/files/2026/12/irss-home-';
+const key = 'irss.homepage.video.last-file';
 const video = document.querySelector('#footage');
 const button = document.querySelector('#motion');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const fallbackClips = ["clip-01.mp4","clip-02.mp4","clip-03.mp4","clip-04.mp4","clip-05.mp4","clip-06.mp4","clip-07.mp4","clip-08.mp4","clip-09.mp4","clip-10.mp4","clip-11.mp4","clip-12.mp4","clip-13.mp4","clip-14.mp4","clip-15.mp4","clip-16.mp4","clip-17.mp4","clip-18.mp4","clip-19.mp4"];
 
-
-
-
-
-
-function nextClip() {
-  let previous = -1;
+async function getPlaylist() {
   try {
-    const stored = localStorage.getItem(key);
-    if (stored !== null) previous = Number(stored);
+    const response = await fetch('./playlist.txt', { cache: 'no-cache', signal: AbortSignal.timeout(4000) });
+    if (response.ok) {
+      const lines = (await response.text()).split(/\r?\n/).map(line => line.trim());
+      const filenames = [...new Set(lines.filter(line => /^[a-z0-9][a-z0-9 ._-]*\.mp4$/i.test(line)))];
+      if (filenames.length) return filenames;
+    }
   } catch {}
-
-
-  const hasPrevious = Number.isInteger(previous) && previous >= 0 && previous < clipCount;
-  let index = Math.floor(Math.random() * (clipCount - (hasPrevious ? 1 : 0)));
-  if (hasPrevious && index >= previous) index += 1;
-
-
-  try {
-    localStorage.setItem(key, String(index));
-  } catch {}
-  return index;
+  return fallbackClips;
 }
 
-
-const clip = String(nextClip() + 1).padStart(2, '0');
-video.poster = posterBase + clip + '.jpg';
-video.muted = true;
-video.src = fileBase + 'clip-' + clip + '.mp4';
+function chooseClip(playlist) {
+  let previous;
+  try { previous = localStorage.getItem(key); } catch {}
+  const choices = playlist.length > 1 ? playlist.filter(file => file !== previous) : playlist;
+  const filename = choices[Math.floor(Math.random() * choices.length)];
+  try { localStorage.setItem(key, filename); } catch {}
+  return filename;
+}
 
 async function play() {
-  try {
-    await video.play();
-  } catch {
-    button.textContent = 'Play footage';
-  }
+  try { await video.play(); } catch { button.textContent = 'Play footage'; }
 }
 
+button.disabled = true;
 button.addEventListener('click', () => {
   if (video.paused) void play();
   else video.pause();
@@ -74,6 +62,16 @@ video.addEventListener('error', () => {
 reducedMotion.addEventListener('change', event => {
   if (event.matches) video.pause();
 });
-if (!reducedMotion.matches) void play();
+
+async function start() {
+  const filename = chooseClip(await getPlaylist());
+  const originalClip = fallbackClips.indexOf(filename);
+  if (originalClip !== -1) video.poster = posterBase + String(originalClip + 1).padStart(2, '0') + '.jpg';
+  video.muted = true;
+  video.src = fileBase + encodeURIComponent(filename);
+  button.disabled = false;
+  if (!reducedMotion.matches) void play();
+}
+void start();
 </script>
 </html>
