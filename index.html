@@ -24,16 +24,16 @@ const button = document.querySelector('#motion');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const fallbackClips = ["clip-01.mp4","clip-02.mp4","clip-03.mp4","clip-04.mp4","clip-05.mp4","clip-06.mp4","clip-07.mp4","clip-08.mp4","clip-09.mp4","clip-10.mp4","clip-11.mp4","clip-12.mp4","clip-13.mp4","clip-14.mp4","clip-15.mp4","clip-16.mp4","clip-17.mp4","clip-18.mp4","clip-19.mp4"];
 
-async function getPlaylist() {
+async function getPlaylist(path = './playlist.txt', fallback = fallbackClips) {
   try {
-    const response = await fetch('./playlist.txt', { cache: 'no-cache', signal: AbortSignal.timeout(4000) });
+    const response = await fetch(path, { cache: 'no-cache', signal: AbortSignal.timeout(4000) });
     if (response.ok) {
       const lines = (await response.text()).split(/\r?\n/).map(line => line.trim());
       const filenames = [...new Set(lines.filter(line => /^[a-z0-9][a-z0-9 ._-]*\.mp4$/i.test(line)))];
       if (filenames.length) return filenames;
     }
   } catch {}
-  return fallbackClips;
+  return fallback;
 }
 
 function chooseClip(playlist) {
@@ -45,6 +45,10 @@ function chooseClip(playlist) {
   return filename;
 }
 
+const preferMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ||
+  new URLSearchParams(location.search).get('mobile') === '1';
+let mobileFiles = new Set();
 let playlist = fallbackClips;
 let filename;
 let failed = false;
@@ -61,7 +65,9 @@ function loadClip(autoplay) {
   video.autoplay = autoplay;
   failed = false;
   button.textContent = 'Play footage';
-  video.src = fileBase + encodeURIComponent(filename);
+  video.src = mobileFiles.has(filename)
+    ? './mobile-' + encodeURIComponent(filename)
+    : fileBase + encodeURIComponent(filename);
 }
 
 function play() {
@@ -100,7 +106,12 @@ reducedMotion.addEventListener('change', event => {
 });
 
 async function start() {
-  playlist = await getPlaylist();
+  const [fullList, mobileList] = await Promise.all([
+    getPlaylist(),
+    preferMobile ? getPlaylist('./mobile-playlist.txt', []) : []
+  ]);
+  playlist = fullList;
+  mobileFiles = new Set(mobileList);
   if (filename) return;
   loadClip(!reducedMotion.matches);
   if (!reducedMotion.matches) play();
