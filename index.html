@@ -48,6 +48,7 @@ function chooseClip(playlist) {
 let playlist = fallbackClips;
 let filename;
 let failed = false;
+const compatibleClip = new URL('./irss-mobile-playback-test.mp4', location.href).href;
 const defaultPoster = video.poster;
 
 function loadClip(autoplay) {
@@ -71,6 +72,13 @@ function play() {
 
 button.addEventListener('click', () => {
   video.autoplay = false;
+  if ((failed || video.error) && video.src !== compatibleClip) {
+    failed = false;
+    video.poster = posterBase + '06.jpg';
+    video.src = compatibleClip;
+    play();
+    return;
+  }
   if (!filename || failed || video.error) loadClip(false);
   if (video.paused) play();
   else video.pause();
@@ -82,7 +90,7 @@ video.addEventListener('pause', () => {
 video.addEventListener('error', () => {
   failed = true;
   video.autoplay = false;
-  button.textContent = 'Try another clip';
+  button.textContent = video.src === compatibleClip ? 'Try another clip' : 'Play compatible clip';
 });
 reducedMotion.addEventListener('change', event => {
   if (event.matches) {
