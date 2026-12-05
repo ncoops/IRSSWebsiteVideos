@@ -45,23 +45,44 @@ function chooseClip(playlist) {
   return filename;
 }
 
-async function play() {
-  try { await video.play(); } catch { button.textContent = 'Play footage'; }
+let playlist = fallbackClips;
+let filename;
+let failed = false;
+const defaultPoster = video.poster;
+
+function loadClip(autoplay) {
+  const available = playlist.filter(file => file !== filename);
+  filename = chooseClip(available.length ? available : playlist);
+  const originalClip = fallbackClips.indexOf(filename);
+  video.poster = originalClip === -1 ? defaultPoster : posterBase + String(originalClip + 1).padStart(2, '0') + '.jpg';
+  video.defaultMuted = true;
+  video.muted = true;
+  video.autoplay = autoplay;
+  failed = false;
+  button.textContent = 'Play footage';
+  video.src = fileBase + encodeURIComponent(filename);
 }
 
-button.disabled = true;
+function play() {
+  video.play().catch(() => {
+    if (!failed && video.paused) button.textContent = 'Play footage';
+  });
+}
+
 button.addEventListener('click', () => {
   video.autoplay = false;
-  if (video.paused) void play();
+  if (!filename || failed || video.error) loadClip(false);
+  if (video.paused) play();
   else video.pause();
 });
-video.addEventListener('play', () => { button.textContent = 'Pause footage'; });
-video.addEventListener('pause', () => { button.textContent = 'Play footage'; });
+video.addEventListener('playing', () => { button.textContent = 'Pause footage'; });
+video.addEventListener('pause', () => {
+  if (!failed) button.textContent = 'Play footage';
+});
 video.addEventListener('error', () => {
-  video.removeAttribute('src');
-  video.load();
-  button.textContent = 'Footage unavailable';
-  button.disabled = true;
+  failed = true;
+  video.autoplay = false;
+  button.textContent = 'Try another clip';
 });
 reducedMotion.addEventListener('change', event => {
   if (event.matches) {
@@ -71,15 +92,10 @@ reducedMotion.addEventListener('change', event => {
 });
 
 async function start() {
-  const filename = chooseClip(await getPlaylist());
-  const originalClip = fallbackClips.indexOf(filename);
-  if (originalClip !== -1) video.poster = posterBase + String(originalClip + 1).padStart(2, '0') + '.jpg';
-  video.defaultMuted = true;
-  video.muted = true;
-  video.autoplay = !reducedMotion.matches;
-  video.src = fileBase + encodeURIComponent(filename);
-  button.disabled = false;
-  if (!reducedMotion.matches) void play();
+  playlist = await getPlaylist();
+  if (filename) return;
+  loadClip(!reducedMotion.matches);
+  if (!reducedMotion.matches) play();
 }
 void start();
 </script>
