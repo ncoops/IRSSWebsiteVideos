@@ -65,9 +65,14 @@ function loadClip(autoplay) {
   video.autoplay = autoplay;
   failed = false;
   button.textContent = 'Play footage';
-  video.src = mobileFiles.has(filename)
-    ? './mobile-' + encodeURIComponent(filename)
-    : fileBase + encodeURIComponent(filename);
+  const encodedFilename = encodeURIComponent(filename);
+  if (filename === 'moose-survey-loop.mp4') {
+    video.src = './' + encodedFilename;
+  } else {
+    video.src = mobileFiles.has(filename)
+      ? './mobile-' + encodedFilename
+      : fileBase + encodedFilename;
+  }
 }
 
 function play() {
