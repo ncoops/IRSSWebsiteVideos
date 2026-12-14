@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-CA"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>IRSS Publications Preview</title>
+<style>body{margin:0;background:#fff;color:#002145;font:1rem/1.6 Arial,sans-serif}header{background:#002145;color:white;padding:2rem max(1.25rem,calc((100% - 70rem)/2))}h1{margin:0}main{max-width:70rem;margin:auto;padding:1.5rem}li{margin-bottom:1rem}a{color:#005487;overflow-wrap:anywhere}</style>
+<header><h1>Publications</h1></header><main><p>Browse papers by Nicholas Coops and co-authors, from his earliest publications in the 1990s to the present. The list is refreshed weekly using OpenAlex.</p><div><section hidden><h2>Indexed publications</h2><ul class="publication-list"></ul></section></div><noscript>This preview requires JavaScript to load the publication feed.</noscript></main>
+<script>
+(() => {
+  const firstList = document.querySelector('.publication-list');
+  if (!firstList) return;
+  const container = firstList.closest('section').parentElement;
+  const sections = new Map();
+  const seen = new Set();
+  const normalTitle = title => title.normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  for (const list of container.querySelectorAll('.publication-list')) {
+    const section = list.closest('section');
+    const year = Number(section.querySelector('h2')?.textContent.trim());
+    if (!year) continue;
+    sections.set(year, section);
+    for (const item of list.children) {
+      const link = item.querySelector('a[href*="doi.org/"]');
+      if (link) seen.add(link.href.split('doi.org/')[1].toLowerCase().trim());
+      const title = item.firstChild?.textContent.trim();
+      if (title) seen.add(normalTitle(title));
+    }
+  }
+  fetch('https://raw.githubusercontent.com/ncoops/IRSSWebsiteVideos/main/publications.json')
+    .then(response => {
+      if (!response.ok) throw new Error('Publications feed unavailable');
+      return response.json();
+    })
+    .then(feed => {
+      if (feed.author_orcid !== '0000-0002-0151-9037' || !Array.isArray(feed.publications)) return;
+      for (const paper of feed.publications) {
+        if (!Number.isInteger(paper.year) || typeof paper.title !== 'string' || !Array.isArray(paper.authors)) continue;
+        const doi = typeof paper.doi === 'string' && /^10\.\d{4,}\//.test(paper.doi) ? paper.doi.toLowerCase() : '';
+        const titleKey = normalTitle(paper.title);
+        if (!titleKey || seen.has(titleKey) || (doi && seen.has(doi))) continue;
+        let section = sections.get(paper.year);
+        if (!section) {
+          section = document.createElement('section');
+          const heading = document.createElement('h2');
+          heading.textContent = String(paper.year);
+          const list = document.createElement('ul');
+          list.className = 'publication-list';
+          section.append(heading, list);
+          const next = [...sections].filter(([year]) => year < paper.year).sort(([a], [b]) => b - a)[0];
+          const last = [...sections].sort(([a], [b]) => a - b)[0];
+          if (next) container.insertBefore(section, next[1]);
+          else if (last) last[1].after(section);
+          else container.append(section);
+          sections.set(paper.year, section);
+        }
+        const item = document.createElement('li');
+        const volume = paper.volume ? paper.volume + (paper.issue ? '(' + paper.issue + ')' : '') : '';
+        const pages = paper.first_page && paper.last_page && paper.first_page !== paper.last_page ? paper.first_page + '–' + paper.last_page : paper.first_page || '';
+        const journal = [paper.journal, volume, pages].filter(Boolean).join(', ');
+        item.append(paper.title, document.createElement('br'), [paper.authors.join('; '), journal].filter(Boolean).join(' · '));
+        const href = doi ? 'https://doi.org/' + doi : /^https:\/\/openalex\.org\/W\d+$/.test(paper.id) ? paper.id : '';
+        if (href) {
+          const link = document.createElement('a');
+          link.href = href;
+          link.textContent = doi ? href : 'OpenAlex record';
+          item.append(document.createElement('br'), link);
+        }
+        section.querySelector('.publication-list').append(item);
+        seen.add(titleKey);
+        if (doi) seen.add(doi);
+      }
+      const date = new Date(feed.updated);
+      if (!Number.isNaN(date.getTime())) {
+        const status = document.createElement('p');
+        status.textContent = 'Publication feed last updated ' + date.toLocaleDateString('en-CA', {dateStyle:'long', timeZone:'America/Vancouver'}) + '.';
+        [...sections].sort(([a], [b]) => b - a)[0]?.[1].before(status);
+      }
+    })
+    .catch(() => { /* The original bibliography remains available. */ });
+})();
+</script>
+</html>
