@@ -1,0 +1,89 @@
+name: Refresh IRSS publications
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 16 * * 1'
+permissions:
+  contents: write
+concurrency: irss-publications-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch publication metadata and validate the feed
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re, time, urllib.error, urllib.parse, urllib.request
+          from pathlib import Path
+
+          def request(path, **params):
+              key = os.environ.get('OPENALEX_API_KEY')
+              if key:
+                  params['api_key'] = key
+              url = 'https://api.openalex.org/' + path + '?' + urllib.parse.urlencode(params)
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(url, timeout=30) as response:
+                          return json.load(response)
+                  except urllib.error.HTTPError as error:
+                      if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                          raise RuntimeError(f'OpenAlex request failed with HTTP {error.code}') from None
+                      time.sleep(2 ** (attempt + 1))
+
+          orcid = '0000-0002-0151-9037'
+          author = request('authors/orcid:' + orcid)
+          author_id = author['id'].rsplit('/', 1)[-1]
+          if not re.fullmatch(r'A[0-9]+', author_id) or not author.get('orcid', '').endswith('/' + orcid):
+              raise RuntimeError('OpenAlex author identity could not be verified')
+
+          records = {}
+          cursor = '*'
+          seen_cursors = set()
+          while cursor:
+              if cursor in seen_cursors:
+                  raise RuntimeError('OpenAlex returned a repeated pagination cursor')
+              seen_cursors.add(cursor)
+              page = request('works', filter=f'author.id:{author_id},type:article|review',
+                             cursor=cursor, per_page=200,
+                             select='id,doi,title,publication_year,publication_date,authorships,primary_location,biblio')
+              for work in page['results']:
+                  title, year = work.get('title'), work.get('publication_year')
+                  if not title or not year:
+                      continue
+                  doi = (work.get('doi') or '').removeprefix('https://doi.org/').lower()
+                  authors = [entry['author']['display_name'] for entry in work['authorships']
+                             if entry['author'].get('display_name')]
+                  source = ((work.get('primary_location') or {}).get('source') or {})
+                  biblio = work.get('biblio') or {}
+                  records[doi or work['id']] = dict(title=title, year=year,
+                      date=work.get('publication_date') or str(year), doi=doi,
+                      id=work['id'], authors=authors, journal=source.get('display_name') or '',
+                      volume=biblio.get('volume'), issue=biblio.get('issue'),
+                      first_page=biblio.get('first_page'), last_page=biblio.get('last_page'))
+              cursor = page['meta'].get('next_cursor')
+
+          target = Path('publications.json')
+          previous = json.loads(target.read_text())['publications'] if target.exists() else []
+          if len(records) < 100 or min(row['year'] for row in records.values()) > 1999:
+              raise RuntimeError('OpenAlex results did not cover the expected historical bibliography')
+          for record in previous:
+              records.setdefault(record['doi'] or record['id'], record)
+          papers = sorted(records.values(), key=lambda row: (row['date'], row['title']), reverse=True)
+          feed = dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
+                      author_orcid=orcid, publications=papers)
+          target.write_text(json.dumps(feed, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(f'{len(papers)} publications, earliest year {min(p["year"] for p in papers)}')
+          PY
+      - name: Publish the last successful bibliography snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add publications.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh IRSS publications feed'
+          git pull --rebase
+          git push
