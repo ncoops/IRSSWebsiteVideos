@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:46:59+00:00",
+  "updated": "2026-12-21T23:05:21+00:00",
   "author_orcid": "0000-0002-0151-9037",
   "publications": [
     {
@@ -11,7 +11,7 @@
       "authors": [
         "Brianne L. Boufford",
         "Nicholas C. Coops",
-        "M. Chernos",
+        "Matthew Chernos",
         "Kim C. Green"
       ],
       "journal": "Canadian Water Resources Journal / Revue canadienne des ressources hydriques",
@@ -31,7 +31,7 @@
         "Rebecca Banbury Morgan",
         "Toby Jackson",
         "Jérôme Chave",
-        "David A. Coomes",
+        "David Anthony Coomes",
         "Katherine C. Cushman",
         "Ricardo Dalagnol",
         "Michele Dalponte",
@@ -47,7 +47,7 @@
         "Mauro Assis",
         "Nicolas Barbier",
         "Andrew Burt",
-        "Ricardo G. César",
+        "Ricardo Gomes César",
         "Jaroslav Červenka",
         "Nicholas C. Coops",
         "Laury Cullen",
@@ -68,7 +68,7 @@
         "Hongcan Guan",
         "Janne Heiskanen",
         "Marco Heurich",
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Bernhard Höfle",
         "Al Hooijer",
         "Andreas Huth",
@@ -219,7 +219,7 @@
         "Sarah E. Gergel",
         "Dominik Röeser"
       ],
-      "journal": "Remote Sensing Applications Society and Environment",
+      "journal": "Remote Sensing Applications: Society and Environment",
       "volume": "44",
       "issue": null,
       "first_page": "102328",
@@ -282,7 +282,7 @@
         "Maxim Dubinin",
         "Laura S. Farwell",
         "Paul R. Elsen",
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Elena Razenkova",
         "Naparat Suttidate",
         "Benjamin Zuckerberg",
@@ -442,7 +442,7 @@
       "authors": [
         "Brianne L. Boufford",
         "Nicholas C. Coops",
-        "M. Chernos",
+        "Matthew Chernos",
         "Kim C. Green"
       ],
       "journal": "Canadian Journal of Remote Sensing",
@@ -620,7 +620,7 @@
         "Tara G. Martin",
         "Robert W. Elner"
       ],
-      "journal": "Remote Sensing Applications Society and Environment",
+      "journal": "Remote Sensing Applications: Society and Environment",
       "volume": "41",
       "issue": null,
       "first_page": "101960",
@@ -638,7 +638,7 @@
         "Joe Meyer",
         "Joanne C. White",
         "Sarah E. Gergel",
-        "Jodi Axelson",
+        "Jodi N. Axelson",
         "Dominik Röeser"
       ],
       "journal": "Ecosystems",
@@ -773,7 +773,7 @@
         "Felix Morsdorf",
         "Lars T. Waser",
         "Jan Dirk Wegner",
-        "Martina L. Hobi"
+        "Martina Lena Hobi"
       ],
       "journal": "Ecological Indicators",
       "volume": "180",
@@ -911,7 +911,7 @@
         "Robert Jackisch",
         "Shan Kothari",
         "Guillaume Tougas",
-        "J. Pablo Arroyo‐Mora",
+        "Juan Pablo Arroyo-Mora",
         "Paul W. Hacker",
         "Nicholas C. Coops",
         "Margaret Kalácska",
@@ -1047,7 +1047,7 @@
         "Txomin Hermosilla",
         "A. Cole Burton"
       ],
-      "journal": "Environmental Research Ecology",
+      "journal": "Environmental Research: Ecology",
       "volume": "4",
       "issue": "2",
       "first_page": "025004",
@@ -1232,7 +1232,7 @@
         "Nicholas C. Coops",
         "Olivier Villemaire‐Côté",
         "Liam Irwin",
-        "Shannon Hagerman",
+        "Shannon M. Hagerman",
         "Nelson Thiffault",
         "Christopher Colton",
         "Bianca N.I. Eskelson",
@@ -1376,9 +1376,9 @@
       "doi": "10.1371/journal.pone.0311940",
       "id": "https://openalex.org/W4404370728",
       "authors": [
-        "M. Liu",
+        "Mingrui Liu",
         "Gregory A. Greene",
-        "Jodi Axelson",
+        "Jodi N. Axelson",
         "Nicholas C. Coops",
         "Ignacio Barbeito",
         "Dominik Röeser"
@@ -1544,7 +1544,7 @@
         "Christopher Mulverhill",
         "Aoife Toomey"
       ],
-      "journal": "Environmental Research Ecology",
+      "journal": "Environmental Research: Ecology",
       "volume": "3",
       "issue": "3",
       "first_page": "035004",
@@ -1734,7 +1734,7 @@
         "Anna L. Crofts",
         "Sabine St‐Jean",
         "Deep Inamdar",
-        "J. Pablo Arroyo‐Mora",
+        "Juan Pablo Arroyo-Mora",
         "Margaret Kalácska",
         "Anne Bruneau",
         "Nicholas C. Coops",
@@ -1911,7 +1911,7 @@
         "Nicholas C. Coops",
         "Christopher Mulverhill",
         "Joanne C. White",
-        "Jodi Axelson"
+        "Jodi N. Axelson"
       ],
       "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
       "volume": "208",
@@ -2105,7 +2105,7 @@
         "Margaret Kalácska",
         "Mark Vellend",
         "Shawn Paul Serbin",
-        "J. Pablo Arroyo‐Mora",
+        "Juan Pablo Arroyo-Mora",
         "Étienne Laliberté"
       ],
       "journal": "Scientific Reports",
@@ -2146,11 +2146,11 @@
         "Peter J. Bellingham",
         "Andreas Bruder",
         "Jillian Campbell",
-        "Michael Catchen",
+        "Michael D. Catchen",
         "Jeannine M. Cavender-Bares",
         "Jonathan M. Chase",
         "Nicholas C. Coops",
-        "Mark J. Costello",
+        "Mark John Costello",
         "Bálint Czúcz",
         "Aurélie Delavaud",
         "María Dornelas",
@@ -2164,7 +2164,7 @@
         "Michael J. Gill",
         "Dominique Gravel",
         "Carlos António Guerra",
-        "Robert Guralnick",
+        "Robert P. Guralnick",
         "Michael Harfoot",
         "Tim Hirsch",
         "Sean Hoban",
@@ -2206,14 +2206,14 @@
         "Timothée Poisot",
         "Laura J. Pollock",
         "Andy Purvis",
-        "Adriana Radulovici",
+        "Adriana E. Radulovici",
         "Duccio Rocchini",
         "Claudia Roeoesli",
         "Michael E. Schaepman",
         "Gabriela Schaepman‐Strub",
         "Dirk S. Schmeller",
         "Ute Schmiedel",
-        "Fabian Schneider",
+        "Fabian D. Schneider",
         "Mangal Man Shakya",
         "Andrew K. Skidmore",
         "Andrew Luke Skowno",
@@ -2338,7 +2338,7 @@
         "Eduarda Martiniano de Oliveira Silveira",
         "Anna M. Pidgeon",
         "Laura S. Farwell",
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Elena Razenkova",
         "Benjamin Zuckerberg",
         "Nicholas C. Coops",
@@ -2633,9 +2633,9 @@
         "Elena Razenkova",
         "Maxim Dubinin",
         "Anna M. Pidgeon",
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Likai Zhu",
-        "Eugenia Bragina",
+        "Eugenia V. Bragina",
         "Andrew M. Allen",
         "Murray K. Clayton",
         "Баскин Леонид Миронович",
@@ -2790,7 +2790,7 @@
         "Nicholas C. Coops",
         "Zachary A. Holden",
         "Brian I. Magi",
-        "A. J. Rigden",
+        "Angela J. Rigden",
         "Tyson E. Ochsner"
       ],
       "journal": "International Journal of Wildland Fire",
@@ -3267,7 +3267,7 @@
         "Alexis Achim",
         "Guillaume Moreau",
         "Nicholas C. Coops",
-        "Jodi Axelson",
+        "Jodi N. Axelson",
         "Julie Barrette",
         "Steve Bédard",
         "Kenneth Earl Byrne",
@@ -3280,11 +3280,11 @@
         "Maude Flamand-Hubert",
         "Tristan R.H. Goodbody",
         "Verena Christiane Griess",
-        "Shannon Hagerman",
+        "Shannon M. Hagerman",
         "Kevin Keys",
         "Benoît Lafleur",
         "Miguel Montoro Girona",
-        "Dave Morris",
+        "Dave M. Morris",
         "Charles A. Nock",
         "Bradley D. Pinno",
         "Patricia Raymond",
@@ -3479,7 +3479,7 @@
         "Piotr Tompalski",
         "Christopher Mulverhill",
         "Catherine Frizzle",
-        "Richard Fournier",
+        "Richard A. Fournier",
         "Shane Furze",
         "Sam Herniman"
       ],
@@ -3569,7 +3569,7 @@
       "doi": "10.1016/j.ecolind.2021.107774",
       "id": "https://openalex.org/W3161417651",
       "authors": [
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Laura S. Farwell",
         "Maxim Dubinin",
         "Dmitrij Kolesov",
@@ -3615,7 +3615,7 @@
         "Joanne C. White",
         "Matilda Annerstedt van den Bosch"
       ],
-      "journal": "Computers Environment and Urban Systems",
+      "journal": "Computers, Environment and Urban Systems",
       "volume": "88",
       "issue": null,
       "first_page": "101653",
@@ -3729,7 +3729,7 @@
         "Jeffery P. Dech",
         "Adam R. Dick",
         "Karin Y. van Ewijk",
-        "Richard Fournier",
+        "Richard A. Fournier",
         "Tristan R.H. Goodbody",
         "Chris R. Hennigar",
         "Antoine Leboeuf",
@@ -3766,7 +3766,7 @@
         "Jeffery P. Dech",
         "Adam R. Dick",
         "Karin Y. van Ewijk",
-        "Richard Fournier",
+        "Richard A. Fournier",
         "Tristan R.H. Goodbody",
         "Chris R. Hennigar",
         "Antoine Leboeuf",
@@ -3832,7 +3832,7 @@
       "doi": "10.1016/j.rse.2021.112396",
       "id": "https://openalex.org/W3136224375",
       "authors": [
-        "J. Pablo Arroyo‐Mora",
+        "Juan Pablo Arroyo-Mora",
         "Margaret Kalácska",
         "Trond Løke",
         "Daniel R. Schlapfer",
@@ -4354,7 +4354,7 @@
         "Joan E. Luther",
         "Olivier R. van Lier"
       ],
-      "journal": "Remote Sensing Applications Society and Environment",
+      "journal": "Remote Sensing Applications: Society and Environment",
       "volume": "19",
       "issue": null,
       "first_page": "100344",
@@ -4371,7 +4371,7 @@
         "Nicholas C. Coops",
         "Sean P. Kearney",
         "A. Cole Burton",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gordon B. Stenhouse"
       ],
       "journal": "Ecological Informatics",
@@ -4398,8 +4398,8 @@
         "Fiona Danks",
         "Felix Morsdorf",
         "Gherardo Chirici",
-        "Richard Lucas",
-        "David A. Coomes",
+        "Richard M. Lucas",
+        "David Anthony Coomes",
         "Nicholas C. Coops"
       ],
       "journal": "Trends in Ecology & Evolution",
@@ -4517,13 +4517,13 @@
         "Elena Razenkova",
         "Volker Christian Radeloff",
         "Maxim Dubinin",
-        "Eugenia Bragina",
+        "Eugenia V. Bragina",
         "Andrew M. Allen",
         "Murray K. Clayton",
         "Anna M. Pidgeon",
         "Баскин Леонид Миронович",
         "Nicholas C. Coops",
-        "Martina L. Hobi"
+        "Martina Lena Hobi"
       ],
       "journal": "Scientific Reports",
       "volume": "10",
@@ -4547,7 +4547,7 @@
         "Martin Queinnec",
         "Joan E. Luther",
         "Olivier R. van Lier",
-        "Richard Fournier",
+        "Richard A. Fournier",
         "Murray E Woods",
         "Paul Treitz",
         "Karin Y. van Ewijk",
@@ -4672,7 +4672,7 @@
         "Ignacio San‐Miguel",
         "Nicholas C. Coops",
         "Raphaël D. Chavardès",
-        "David Andison",
+        "David W. Andison",
         "Paul D. Pickell"
       ],
       "journal": "Ecosphere",
@@ -4748,7 +4748,7 @@
         "Nicholas C. Coops",
         "Ethan E. Berman",
         "Sean P. Kearney",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "A. Cole Burton",
         "Gordon B. Stenhouse"
       ],
@@ -5057,7 +5057,7 @@
       "authors": [
         "Nicholas C. Coops",
         "Douglas K. Bolton",
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Volker Christian Radeloff"
       ],
       "journal": "Ecological Indicators",
@@ -5076,7 +5076,7 @@
         "Sean P. Kearney",
         "Nicholas C. Coops",
         "Gordon B. Stenhouse",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Txomin Hermosilla",
         "Joanne C. White",
         "Michael A. Wulder"
@@ -5095,7 +5095,7 @@
       "id": "https://openalex.org/W2962218352",
       "authors": [
         "Naparat Suttidate",
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Anna M. Pidgeon",
         "Philip D. Round",
         "Nicholas C. Coops",
@@ -5338,7 +5338,7 @@
         "Naparat Suttidate",
         "Bruce E. Young",
         "Likai Zhu",
-        "Martina L. Hobi"
+        "Martina Lena Hobi"
       ],
       "journal": "Remote Sensing of Environment",
       "volume": "222",
@@ -5586,7 +5586,7 @@
         "Marc Cattet",
         "Sean P. Kearney",
         "Gordon B. Stenhouse",
-        "Scott E. Nielsen"
+        "Scott Eric Nielsen"
       ],
       "journal": "Journal of Applied Ecology",
       "volume": "56",
@@ -5818,7 +5818,7 @@
       "id": "https://openalex.org/W2803065842",
       "authors": [
         "Ignacio San‐Miguel",
-        "David Andison",
+        "David W. Andison",
         "Nicholas C. Coops"
       ],
       "journal": "International Journal of Digital Earth",
@@ -5980,7 +5980,7 @@
         "David Raubenheimer",
         "Gordon B. Stenhouse",
         "Nicholas C. Coops",
-        "Scott E. Nielsen"
+        "Scott Eric Nielsen"
       ],
       "journal": "Ecology and Evolution",
       "volume": "8",
@@ -5999,7 +5999,7 @@
         "Nicholas C. Coops",
         "Sarah E. Gergel",
         "Christopher W. Bater",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "J. John Stadt",
         "Mark C. Drever"
       ],
@@ -6099,7 +6099,7 @@
         "Barry White",
         "Piotr Tompalski",
         "Nicholas C. Coops",
-        "Scott E. Nielsen"
+        "Scott Eric Nielsen"
       ],
       "journal": "Journal of Plant Ecology",
       "volume": "12",
@@ -6218,7 +6218,7 @@
         "Monica Kohler",
         "Barry White",
         "J. John Stadt",
-        "Scott E. Nielsen"
+        "Scott Eric Nielsen"
       ],
       "journal": "Forest Ecology and Management",
       "volume": "409",
@@ -6255,7 +6255,7 @@
         "Colin Ferster",
         "Christopher W. Bater",
         "Karen D. Blouin",
-        "Mike Flannigan",
+        "Mike D. Flannigan",
         "Jinkai Zhang"
       ],
       "journal": "Scientific Reports",
@@ -6391,7 +6391,7 @@
       "id": "https://openalex.org/W2618686423",
       "authors": [
         "Ignacio San‐Miguel",
-        "David Andison",
+        "David W. Andison",
         "Nicholas C. Coops"
       ],
       "journal": "Forest Ecology and Management",
@@ -6450,7 +6450,7 @@
       "doi": "10.1016/j.rse.2017.04.018",
       "id": "https://openalex.org/W2607587578",
       "authors": [
-        "Martina L. Hobi",
+        "Martina Lena Hobi",
         "Maxim Dubinin",
         "Catherine Helen Graham",
         "Nicholas C. Coops",
@@ -6631,7 +6631,7 @@
         "Weimin Ju",
         "Nicholas C. Coops",
         "Thomas Andrew Black",
-        "Jing M. Chen",
+        "Jing Ming Chen",
         "Xiaocui Wu"
       ],
       "journal": "IEEE Transactions on Geoscience and Remote Sensing",
@@ -6650,7 +6650,7 @@
         "Xuan Guo",
         "Nicholas C. Coops",
         "Piotr Tompalski",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Christopher W. Bater",
         "J. John Stadt"
       ],
@@ -6783,7 +6783,7 @@
       "authors": [
         "Ryan Powers",
         "Nicholas C. Coops",
-        "Vivitskaia Tulloch",
+        "Vivitskaia J. D. Tulloch",
         "Sarah E. Gergel",
         "Trisalyn A. Nelson",
         "Michael A. Wulder"
@@ -6846,7 +6846,7 @@
         "P. J. Sellers",
         "Lênio Soares Galvão",
         "Luiz E. O. C. Aragão",
-        "Liana O. Anderson",
+        "Liana Oighenstein Anderson",
         "Caroline Nichol",
         "Richard H. Waring"
       ],
@@ -6998,7 +6998,7 @@
         "Paul D. Pickell",
         "Nicholas C. Coops",
         "Sarah E. Gergel",
-        "David Andison",
+        "David W. Andison",
         "Peter Marshall"
       ],
       "journal": "PLoS ONE",
@@ -7038,7 +7038,7 @@
         "Andrew C.R. Braid",
         "Nicholas C. Coops",
         "Piotr Tompalski",
-        "Scott E. Nielsen"
+        "Scott Eric Nielsen"
       ],
       "journal": "Forest Ecology and Management",
       "volume": "377",
@@ -7130,7 +7130,7 @@
       "id": "https://openalex.org/W2400217978",
       "authors": [
         "Ignacio San‐Miguel",
-        "David Andison",
+        "David W. Andison",
         "Nicholas C. Coops",
         "Gregory J. M. Rickbeil"
       ],
@@ -7170,7 +7170,7 @@
         "Piotr Tompaski",
         "Wiebe Nijland",
         "Gregory J. M. Rickbeil",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Christopher W. Bater",
         "J. John Stadt"
       ],
@@ -7580,7 +7580,7 @@
         "Wiebe Nijland",
         "Nicholas C. Coops",
         "S. Ellen Macdonald",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Christopher W. Bater",
         "Barry White",
         "Jae Ogilvie",
@@ -7685,7 +7685,7 @@
         "Nicholas C. Coops",
         "Gary N. Geller",
         "Matthew C. Hansen",
-        "Richard Lucas",
+        "Richard M. Lucas",
         "C.A. Mücher",
         "Brian O'Connor",
         "Marc Paganini",
@@ -7765,7 +7765,7 @@
         "Marc Cattet",
         "Nicholas C. Coops",
         "David Janz",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gordon B. Stenhouse"
       ],
       "journal": "",
@@ -7784,7 +7784,7 @@
         "Wiebe Nijland",
         "Nicholas C. Coops",
         "S. Ellen Macdonald",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Christopher W. Bater",
         "J. John Stadt"
       ],
@@ -7914,7 +7914,7 @@
       "authors": [
         "Gregory J. M. Rickbeil",
         "Nicholas C. Coops",
-        "Jan Adamczewski"
+        "Jan Z. Adamczewski"
       ],
       "journal": "Remote Sensing of Environment",
       "volume": "164",
@@ -7948,7 +7948,7 @@
       "id": "https://openalex.org/W1983432010",
       "authors": [
         "Paul D. Pickell",
-        "David Andison",
+        "David W. Andison",
         "Nicholas C. Coops",
         "Sarah E. Gergel",
         "Peter Marshall"
@@ -7968,7 +7968,7 @@
       "authors": [
         "Wiebe Nijland",
         "Nicholas C. Coops",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gordon B. Stenhouse"
       ],
       "journal": "International Journal of Applied Earth Observation and Geoinformation",
@@ -8082,8 +8082,8 @@
         "Jeffrey A. Hicke",
         "Cho‐ying Huang",
         "Robert E. Kennedy",
-        "Daniel Krofcheck",
-        "M. E. Litvak",
+        "Daniel Joseph Krofcheck",
+        "Marcy E. Litvak",
         "Arjan J. H. Meddens",
         "Jordan D. Muss",
         "Robinson Isaac Negrón-Juárez",
@@ -8172,7 +8172,7 @@
         "Thomas Hilker",
         "Trisalyn A. Nelson",
         "Michael A. Wulder",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gordon B. Stenhouse"
       ],
       "journal": "Canadian Journal of Remote Sensing",
@@ -8225,7 +8225,7 @@
       "id": "https://openalex.org/W2169634634",
       "authors": [
         "Wiebe Nijland",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Nicholas C. Coops",
         "Michael A. Wulder",
         "Gordon B. Stenhouse"
@@ -8301,7 +8301,7 @@
       "doi": "10.3390/d6030396",
       "id": "https://openalex.org/W2007796998",
       "authors": [
-        "Trevor Jones",
+        "Trevor Gareth Jones",
         "Nicholas C. Coops",
         "Sarah E. Gergel",
         "Tara Sharma"
@@ -8322,7 +8322,7 @@
         "Paul D. Pickell",
         "Sarah E. Gergel",
         "Nicholas C. Coops",
-        "David Andison"
+        "David W. Andison"
       ],
       "journal": "Land",
       "volume": "3",
@@ -8511,7 +8511,7 @@
         "Txomin Hermosilla",
         "Nicholas C. Coops",
         "Luis Ángel Ruiz",
-        "L. Monika Moskal"
+        "Ludmila Monika Moskal"
       ],
       "journal": "Remote Sensing Letters",
       "volume": "5",
@@ -8632,7 +8632,7 @@
       "authors": [
         "Petra D’Odorico",
         "Alemu Gonsamo",
-        "B. Pinty",
+        "Bernard Pinty",
         "Nadine Gobron",
         "Nicholas C. Coops",
         "Elias Mendez",
@@ -8772,7 +8772,7 @@
         "Dongjie Fu",
         "Douglas E. J. Worthy",
         "Guang Xu",
-        "T. A. Black"
+        "T. Andrew Black"
       ],
       "journal": "Theoretical and Applied Climatology",
       "volume": "118",
@@ -8808,7 +8808,7 @@
         "Luis Ángel Ruiz",
         "Alexandra N. Kazakova",
         "Nicholas C. Coops",
-        "L. Monika Moskal"
+        "Ludmila Monika Moskal"
       ],
       "journal": "International Journal of Wildland Fire",
       "volume": "23",
@@ -9109,7 +9109,7 @@
       "id": "https://openalex.org/W1985979917",
       "authors": [
         "Paul D. Pickell",
-        "David Andison",
+        "David W. Andison",
         "Nicholas C. Coops"
       ],
       "journal": "Forest Ecology and Management",
@@ -9241,9 +9241,9 @@
         "Simon Ferrier",
         "Michéle Walters",
         "Gary N. Geller",
-        "R.H.G. Jongman",
+        "Robert H.G. Jongman",
         "Robert J. Scholes",
-        "Michael W. Bruford",
+        "Michael William Bruford",
         "Neil Alistair Brummitt",
         "Stuart H. M. Butchart",
         "Ana Cristina Cardoso",
@@ -9338,7 +9338,7 @@
       "doi": "10.1080/01431161.2012.750019",
       "id": "https://openalex.org/W1978519745",
       "authors": [
-        "Trevor Jones",
+        "Trevor Gareth Jones",
         "Peter Arcese",
         "Tara Sharma",
         "Nicholas C. Coops"
@@ -9445,7 +9445,7 @@
       "last_page": "3766"
     },
     {
-      "title": "Vegetation phenology can be captured with digital repeat photography and linked to variability of root nutrition in H edysarum alpinum",
+      "title": "Vegetation phenology can be captured with digital repeat photography and linked to variability of root nutrition in Hedysarum alpinum",
       "year": 2012,
       "date": "2012-09-24",
       "doi": "10.1111/avsc.12000",
@@ -9456,7 +9456,7 @@
         "Sean C. P. Coogan",
         "Christopher W. Bater",
         "Michael A. Wulder",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gregory J. McDermid",
         "Gordon B. Stenhouse"
       ],
@@ -9532,7 +9532,7 @@
         "C. Ronnie Drever",
         "Steven G. Cumming"
       ],
-      "journal": "Progress in Physical Geography Earth and Environment",
+      "journal": "Progress in Physical Geography: Earth and Environment",
       "volume": "37",
       "issue": "1",
       "first_page": "36",
@@ -9588,7 +9588,7 @@
         "Nicholas C. Coops",
         "Dongjie Fu",
         "Hank A. Margolis",
-        "B. D. Amiro",
+        "Brian D. Amiro",
         "T. Andrew Black",
         "Muhammad Altaf Arain",
         "Alan Barr",
@@ -9632,7 +9632,7 @@
       "authors": [
         "Paul D. Pickell",
         "Nicholas C. Coops",
-        "David Andison"
+        "David W. Andison"
       ],
       "journal": "",
       "volume": null,
@@ -9973,7 +9973,7 @@
         "Inna Olchovski",
         "Thoreau Rory Tooke",
         "M. van der Laan",
-        "James Voogt"
+        "James A. Voogt"
       ],
       "journal": "Atmospheric Environment",
       "volume": "45",
@@ -9992,7 +9992,7 @@
         "Thomas Hilker",
         "Christopher W. Bater",
         "Michael A. Wulder",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gregory J. McDermid",
         "Gordon B. Stenhouse"
       ],
@@ -10009,7 +10009,7 @@
       "doi": "10.1080/01431161.2011.559289",
       "id": "https://openalex.org/W2017706717",
       "authors": [
-        "Trevor Jones",
+        "Trevor Gareth Jones",
         "Nicholas C. Coops",
         "Tara Sharma"
       ],
@@ -10054,7 +10054,7 @@
         "Alexei Lyapustin",
         "T. Andrew Black",
         "Michael A. Wulder",
-        "R. Leuning",
+        "Ray Leuning",
         "Alan Barr",
         "David Y. Hollinger",
         "Bill Munger",
@@ -10073,8 +10073,8 @@
       "doi": "10.1016/j.ecolmodel.2011.06.005",
       "id": "https://openalex.org/W2083355598",
       "authors": [
-        "Z. Wang",
-        "R. F. Grant",
+        "Zihan Wang",
+        "Robert F. Grant",
         "Muhammad Altaf Arain",
         "B.N. Chen",
         "Nicholas C. Coops",
@@ -10175,7 +10175,7 @@
         "Christopher W. Bater",
         "Nicholas C. Coops",
         "Michael A. Wulder",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gregory J. McDermid",
         "Gordon B. Stenhouse"
       ],
@@ -10217,7 +10217,7 @@
       "authors": [
         "Thoreau Rory Tooke",
         "Nicholas C. Coops",
-        "James Voogt",
+        "James A. Voogt",
         "Michael J. Meitner"
       ],
       "journal": "Landscape and Urban Planning",
@@ -10269,7 +10269,7 @@
       "doi": "10.1111/j.1526-100x.2010.00684.x",
       "id": "https://openalex.org/W2009514137",
       "authors": [
-        "Trevor Jones",
+        "Trevor Gareth Jones",
         "Nicholas C. Coops",
         "Tara Sharma"
       ],
@@ -10342,9 +10342,9 @@
       "authors": [
         "Baozhang Chen",
         "Nicholas C. Coops",
-        "T. A. Black",
+        "T. Andrew Black",
         "Rachhpal S. Jassal",
-        "Jing M. Chen",
+        "Jing Ming Chen",
         "Mark Stephen Johnson"
       ],
       "journal": "Global Change Biology",
@@ -10424,7 +10424,7 @@
         "Caroline Nichol",
         "T. Andrew Black",
         "Michael A. Wulder",
-        "R. Leuning",
+        "Ray Leuning",
         "Alan Barr",
         "Yuestas Tharmeegan David",
         "Compton J. Tucker"
@@ -10569,7 +10569,7 @@
         "Nicholas C. Coops",
         "Michael A. Wulder",
         "Thomas Hilker",
-        "Scott E. Nielsen",
+        "Scott Eric Nielsen",
         "Gregory J. McDermid",
         "Gordon B. Stenhouse"
       ],
@@ -10626,7 +10626,7 @@
         "Nicholas C. Coops",
         "Dongjie Fu",
         "Hank A. Margolis",
-        "B. D. Amiro",
+        "Brian D. Amiro",
         "Alan Barr",
         "T. Andrew Black",
         "Muhammad Altaf Arain",
@@ -10685,7 +10685,7 @@
       "doi": "10.1016/j.rse.2010.07.002",
       "id": "https://openalex.org/W2084291846",
       "authors": [
-        "Trevor Jones",
+        "Trevor Gareth Jones",
         "Nicholas C. Coops",
         "Tara Sharma"
       ],
@@ -10981,7 +10981,7 @@
       "doi": "10.1080/01431160903349040",
       "id": "https://openalex.org/W2065910099",
       "authors": [
-        "Trevor Jones",
+        "Trevor Gareth Jones",
         "Nicholas C. Coops",
         "Tara Sharma"
       ],
@@ -11108,7 +11108,7 @@
         "Andreas Christen",
         "Nicholas C. Coops",
         "Ronald Kellett",
-        "T. R. Oke",
+        "Timothy R. Oke",
         "Inno Olchovski"
       ],
       "journal": "",
@@ -11128,7 +11128,7 @@
         "Brian Klinkenberg",
         "Nicholas C. Coops"
       ],
-      "journal": "Environment and Planning B Planning and Design",
+      "journal": "Environment and Planning B: Planning and Design",
       "volume": "37",
       "issue": "6",
       "first_page": "1040",
@@ -11143,7 +11143,7 @@
       "authors": [
         "Robbie A. Hember",
         "Nicholas C. Coops",
-        "T. A. Black",
+        "T. Andrew Black",
         "Robert D. Guy"
       ],
       "journal": "Agricultural and Forest Meteorology",
@@ -11659,7 +11659,7 @@
         "Nicholas C. Coops",
         "Thoreau Rory Tooke",
         "Andreas Christen",
-        "James Voogt"
+        "James A. Voogt"
       ],
       "journal": "Canadian Journal of Remote Sensing",
       "volume": "35",
@@ -11864,7 +11864,7 @@
         "Thoreau Rory Tooke",
         "Nicholas C. Coops",
         "Nicholas Goodwin",
-        "James Voogt"
+        "James A. Voogt"
       ],
       "journal": "Remote Sensing of Environment",
       "volume": "113",
@@ -11952,7 +11952,7 @@
         "Sarah E. Gergel",
         "Trisalyn A. Nelson"
       ],
-      "journal": "Progress in Physical Geography Earth and Environment",
+      "journal": "Progress in Physical Geography: Earth and Environment",
       "volume": "32",
       "issue": "5",
       "first_page": "503",
@@ -12243,7 +12243,7 @@
         "Tim R. McVicar",
         "Neil J. McKenzie",
         "Mike Grundy",
-        "R. Webster",
+        "Richard Webster",
         "Anthony J. Ringrose-Voase"
       ],
       "journal": "",
@@ -12407,7 +12407,7 @@
       "authors": [
         "Nicholas C. Coops",
         "Rachhpal S. Jassal",
-        "R. Leuning",
+        "Ray Leuning",
         "Andy T. Black",
         "Kai Morgenstern"
       ],
@@ -12446,7 +12446,7 @@
         "Michael A. Wulder",
         "Tian Han"
       ],
-      "journal": "Progress in Physical Geography Earth and Environment",
+      "journal": "Progress in Physical Geography: Earth and Environment",
       "volume": "31",
       "issue": "3",
       "first_page": "235",
@@ -12664,7 +12664,7 @@
       "id": "https://openalex.org/W2094451874",
       "authors": [
         "Nicholas C. Coops",
-        "T. A. Black",
+        "T. Andrew Black",
         "Rachhpal S. Jassal",
         "John A. Trofymow",
         "Kai Morgenstern"
@@ -12719,7 +12719,7 @@
       "authors": [
         "Michael J. Hill",
         "A HELD",
-        "R. Leuning",
+        "Ray Leuning",
         "Nicholas C. Coops",
         "Dale E. Hughes",
         "Helen Cleugh"
@@ -12737,7 +12737,7 @@
       "doi": "10.1016/j.rse.2005.06.016",
       "id": "https://openalex.org/W2099915029",
       "authors": [
-        "R. Leuning",
+        "Ray Leuning",
         "Dale E. Hughes",
         "Paul Daniel",
         "Nicholas C. Coops",
@@ -13263,7 +13263,7 @@
       "id": "https://openalex.org/W2007295545",
       "authors": [
         "Nicholas C. Coops",
-        "S. Dury",
+        "Stephen J. Dury",
         "Marie-Louise Smith",
         "Mary E. Martin",
         "Scott V. Ollinger"
